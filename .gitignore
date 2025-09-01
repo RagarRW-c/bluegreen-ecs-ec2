@@ -1,0 +1,27 @@
+# Terraform cache & providers
+.terraform/
+.terraform.*
+
+# State'y i crashe
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Lokalne zmienne/sekrety
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Edytory/system
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
